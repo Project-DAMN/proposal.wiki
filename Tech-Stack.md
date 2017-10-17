@@ -19,3 +19,8 @@
 
 - [React Native](https://facebook.github.io/react-native)
 - [Expo](https://expo.io/)
+
+
+### JavaScript
+
+- [JavaScript Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
