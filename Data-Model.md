@@ -6,6 +6,8 @@ SENSORS
 
 READINGS (TimeScale table)
 --------
-- sensor_id :: foreign key
-- timestamp :: primary key
-- reading :: whatever...
+| field          | type           |
+| :------------- | :------------- |
+| sensor_id      | foreign key    |
+| timestamp      | primary key    |
+| reading        | ?? non null    |
